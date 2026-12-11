@@ -1,6 +1,6 @@
 {
   "sdk": {
-    "version": "9.0.201",
+    "version": "11.0.101",
     "rollForward": "major"
   },
   "msbuild-sdks": {
